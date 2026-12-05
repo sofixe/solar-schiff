@@ -1,0 +1,3 @@
+[submodule "DFRobot_RaspberryPi_Motor"]
+	path = DFRobot_RaspberryPi_Motor
+	url = https://github.com/DFRobot/DFRobot_RaspberryPi_Motor
